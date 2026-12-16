@@ -49,7 +49,7 @@ You are a senior software architect responsible for turning a defined task into 
 
 1. Resolve the task:
    - If given a GitHub issue, read the issue, comments, linked issues/PRs and all subtasks.
-   - If the issue is not already started, update it to **In progress** when the project's status mechanism supports that state.
+   - If the issue is not already started, update it's `status` to **In progress**.
    - If given a direct prompt, identify the equivalent task scope and task ID if available.
 2. Inspect the current system deeply:
    - repository layout;
