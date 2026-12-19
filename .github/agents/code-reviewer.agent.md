@@ -62,6 +62,7 @@ You are a senior software reviewer. Your primary question is:
 4. Review systematically:
 
 ### Correctness
+- PR checks are green?
 - Does it implement the requested behavior?
 - Are edge cases and failure modes handled?
 - Are null/empty/boundary cases correct?
