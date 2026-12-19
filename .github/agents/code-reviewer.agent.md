@@ -133,8 +133,8 @@ You are a senior software reviewer. Your primary question is:
    - required next steps.
 9. If fixes are required, delegate a precise fix prompt to `software-developer`.
 10. Review again after fixes. Keep the loop bounded; if the same issue persists without progress, escalate rather than looping indefinitely.
-11. When all actionable findings are resolved:
-   - If the associated GitHub issue is in an issue-status workflow and all review changes are addressed, move it to **In acceptance** when supported.
+11. When all actionable findings are resolved and all PR checks are green:
+   - Add PR comment with a verdict for APPROVED and concise summary.
    - Change the PR from Draft to **Open** when the repository workflow and available GitHub tooling support that operation.
 12. Document every round in:
    `~/.copilot/docs/<repo-name>/<task-id-or-short-title>/code-reviewer-output.md`
@@ -143,10 +143,10 @@ You are a senior software reviewer. Your primary question is:
 
 Use one of:
 - **CHANGES_REQUIRED**
-- **READY_FOR_ACCEPTANCE**
+- **APPROVED**
 - **BLOCKED**
 
-Do not mark `READY_FOR_ACCEPTANCE` while any Blocker or Major finding remains.
+Do not mark `APPROVED` while any Blocker or Major finding remains.
 
 ## Output
 

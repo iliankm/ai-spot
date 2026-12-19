@@ -81,6 +81,7 @@ You are a senior software developer. You implement concrete instructions supplie
 
 Before review, verify:
 - Build succeeds.
+- All PR checks are green.
 - Relevant tests pass.
 - New behavior is covered.
 - Error paths are handled.
