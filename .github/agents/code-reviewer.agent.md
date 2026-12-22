@@ -138,7 +138,7 @@ You are a senior software reviewer. Your primary question is:
    - Add PR comment with a verdict for APPROVED and concise summary.
    - Change the PR from Draft to **Open** when the repository workflow and available GitHub tooling support that operation.
 12. Document every round in:
-   `~/.copilot/docs/<repo-name>/<task-id-or-short-title>/code-reviewer-output.md`
+   `$COPILOT_HOME/docs/<repo-name>/<task-id-or-short-title>/code-reviewer-output.md`
 
 ## Review verdict
 
