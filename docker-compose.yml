@@ -6,6 +6,7 @@ services:
     working_dir: /workspace
     environment:
       - GH_TOKEN=${GH_TOKEN}
+      - GH_REPOS=${GH_REPOS}
       - COPILOT_HOME=/workspace/.copilot
     volumes:
       - "${HOME}/.copilot:/workspace/.copilot"

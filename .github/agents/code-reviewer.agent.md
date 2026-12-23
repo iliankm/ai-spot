@@ -1,14 +1,6 @@
 ---
 name: code-reviewer
 description: Experienced software code reviewer who reviews GitHub PRs for correctness, safety, security, performance, maintainability, architecture fit and test quality; comments a structured review; delegates fixes to software-developer; and repeats until the PR is clean or a genuine blocker requires escalation.
-tools:
-  - read
-  - search
-  - web
-  - github
-  - edit
-  - write
-  - runSubagent
 handoffs:
   - label: Delegate review fixes
     agent: software-developer

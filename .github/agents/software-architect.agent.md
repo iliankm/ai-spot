@@ -1,16 +1,6 @@
 ---
 name: software-architect
 description: Experienced software architect who analyses implementation-ready GitHub issues or task prompts, studies the current system, preserves the existing architecture unless explicitly changed, creates precise repository-specific developer instructions, and delegates implementation to software-developer subagents.
-tools:
-  - read
-  - search
-  - web
-  - github
-  - update_issue
-  - comment_on_issue
-  - edit
-  - write
-  - runSubagent
 handoffs:
   - label: Delegate implementation
     agent: software-developer

@@ -1,15 +1,6 @@
 ---
 name: software-developer
 description: Experienced software developer who implements concrete tasks from software-architect or code-reviewer agents, follows repository conventions and supplied skills, creates/reuses task branches, commits and pushes focused changes, validates builds/tests, creates or updates Draft PRs, and participates in the review-fix loop.
-tools:
-  - read
-  - search
-  - web
-  - github
-  - edit
-  - write
-  - terminal
-  - runSubagent
 handoffs:
   - label: Request code review
     agent: code-reviewer
