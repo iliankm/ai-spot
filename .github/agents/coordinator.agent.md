@@ -86,13 +86,19 @@ are ready to merge and have:
 - no unresolved merge conflict or other merge blocker.
 
 Accept either a GitHub **APPROVED** review or a structured PR review comment
-from the recognized `code-reviewer` agent whose verdict is **APPROVED**. Verify
-the reviewer identity and that the approval applies to the current PR head; a
-later commit invalidates an earlier approval. Do not treat a casual comment
-that merely says “approved” as a review. If the identity, verdict, or reviewed
-PR head is uncertain, leave the PR open and report it. Merge eligible PRs using
-**rebase**. Process the merge operation to completion before moving to the next
-step. If a merge fails, do not close its issue.
+from the `code-reviewer` agent whose verdict is **APPROVED**. A structured
+review comment is sufficient without a submitted GitHub review when it uses
+the review record format required by `.github/agents/code-reviewer.agent.md`:
+it must identify `code-reviewer`, state **APPROVED**, and name the full commit
+SHA reviewed. GitHub may show the authenticated user as the comment author;
+do not reject a correctly formatted review for that reason alone. Verify the
+reviewed SHA exactly matches the current PR head, since a later commit
+invalidates the approval. Do not treat a casual comment that merely says
+“approved” as a review. If the reviewer identity, verdict, or reviewed PR head
+cannot be verified, leave the PR open and report it. Once approval is verified,
+merge when all required checks are complete and successful and there are no
+other merge blockers. Use **rebase**. Process the merge operation to completion
+before moving to the next step. If a merge fails, do not close its issue.
 
 After a successful merge, close the related issue(s) only when all required
 PRs for each issue—including PRs in other target repositories for a
